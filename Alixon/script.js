@@ -1,8 +1,8 @@
 // Configuración de nombres y mensajes
 const CONFIG = {
   segundosCarga: 3,
-  para: "Sonia",
-  de: "Jefferson ❤️",
+  para: "Dante",
+  de: "Alixon ❤️",
   mensajeInicial: "“Espero que te guste, mi amor. ♥ Lo hice con todo mi corazón, solo para ti.”",
   recuerdos: [
     "Recuerdo 1: cada momento contigo es especial. ❤️",
